@@ -1,0 +1,23 @@
+# Centralized Hyperparameters for Solar Anomaly Pipeline
+
+# Dataset Configuration
+dataset:
+  root_dir: "./data"
+  num_classes: 7
+  class_names:
+    - "Bird Drop"
+    - "Defective"
+    - "Dusty"
+    - "Electrical Damage"
+    - "Non Defective"
+    - "Physical Damage"
+    - "Snow"
+
+# Model Hyperparameters
+training:
+  model_architecture: "yolov8n.pt"  # Lightweight nano model for fast iteration
+  epochs: 15                        # 15 epochs is perfect for a portfolio baseline
+  batch_size: 16
+  img_size: 640
+  device: "cpu"                     # Switch to "cuda" later if you have an NVIDIA GPU
+  learning_rate: 0.01

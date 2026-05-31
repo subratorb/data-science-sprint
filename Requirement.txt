@@ -1,0 +1,17 @@
+# --- Core Data Science & Image Processing ---
+numpy>=1.24.0,<2.0.0
+opencv-python>=4.8.0
+pyyaml>=6.0.1
+pathlib>=1.0.1
+
+# --- Deep Learning & Computer Vision Ecosystem ---
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.1.0
+
+# --- Code Quality, Linting & Formatting ---
+black>=23.10.0
+flake8>=6.1.0
+
+# --- Visualization & Tracking ---
+tensorboard>=2.14.0
